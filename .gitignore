@@ -1,0 +1,17 @@
+# Not part of the submission
+_build/
+*.bak
+.DS_Store
+__pycache__/
+*.pyc
+.venv/
+
+# The four held-out annual reports are public CNINFO filings and are large
+# (23 MB together). They are excluded so the repository stays small; the
+# in-domain Moutai excerpt is kept so run_regression.py reproduces without
+# any download. See experiment/corpus/README.md for the download links and
+# SHA-256 of the excluded files.
+experiment/corpus/yili_2024.pdf
+experiment/corpus/wuliangye_2024.pdf
+experiment/corpus/vanke_2024.pdf
+experiment/corpus/gree_2024.pdf

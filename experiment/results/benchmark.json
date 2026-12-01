@@ -1,0 +1,1345 @@
+{
+  "coverage_gate": 0.98,
+  "integrity_window": [
+    0.9,
+    1.3
+  ],
+  "settings": {
+    "lines": {
+      "vertical_strategy": "lines",
+      "horizontal_strategy": "lines",
+      "snap_tolerance": 3,
+      "join_tolerance": 3,
+      "edge_min_length": 3
+    },
+    "text": {
+      "vertical_strategy": "text",
+      "horizontal_strategy": "text"
+    },
+    "mixed": {
+      "vertical_strategy": "text",
+      "horizontal_strategy": "lines",
+      "snap_tolerance": 3,
+      "join_tolerance": 3,
+      "edge_min_length": 3
+    }
+  },
+  "methods": [
+    "inherited",
+    "text-only",
+    "adaptive",
+    "adaptive+derived"
+  ],
+  "reports": [
+    {
+      "label": "Moutai 2024 (in-domain)",
+      "file": "moutai_2024_excerpt.pdf",
+      "pages": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "missing": false,
+      "methods": {
+        "inherited": {
+          "pages": [
+            {
+              "page": 1,
+              "strategy_used": "lines",
+              "strategies_evaluated": 1,
+              "amounts_in_text": 2,
+              "coverage": 1.0,
+              "n_fragments": 1,
+              "max_cols": 4,
+              "printed_amount_lines": 1,
+              "rows_with_amount": 1,
+              "row_integrity": 1.0
+            },
+            {
+              "page": 2,
+              "strategy_used": "lines",
+              "strategies_evaluated": 1,
+              "amounts_in_text": 49,
+              "coverage": 1.0,
+              "n_fragments": 1,
+              "max_cols": 4,
+              "printed_amount_lines": 25,
+              "rows_with_amount": 25,
+              "row_integrity": 1.0
+            },
+            {
+              "page": 3,
+              "strategy_used": "lines",
+              "strategies_evaluated": 1,
+              "amounts_in_text": 33,
+              "coverage": 1.0,
+              "n_fragments": 1,
+              "max_cols": 4,
+              "printed_amount_lines": 18,
+              "rows_with_amount": 18,
+              "row_integrity": 1.0
+            },
+            {
+              "page": 4,
+              "strategy_used": "lines",
+              "strategies_evaluated": 1,
+              "amounts_in_text": 35,
+              "coverage": 1.0,
+              "n_fragments": 2,
+              "max_cols": 4,
+              "printed_amount_lines": 18,
+              "rows_with_amount": 18,
+              "row_integrity": 1.0
+            }
+          ],
+          "coverage_mean": 1.0,
+          "coverage_min": 1.0,
+          "pages_below_half": 0,
+          "row_integrity_mean": 1.0,
+          "row_integrity_min": 1.0,
+          "row_integrity_max": 1.0,
+          "pages_inflated": 0,
+          "pages_collapsed": 0,
+          "total_fragments": 5,
+          "max_cols": 4
+        },
+        "text-only": {
+          "pages": [
+            {
+              "page": 1,
+              "strategy_used": "text",
+              "strategies_evaluated": 1,
+              "amounts_in_text": 2,
+              "coverage": 0.0,
+              "n_fragments": 1,
+              "max_cols": 1,
+              "printed_amount_lines": 1,
+              "rows_with_amount": 0,
+              "row_integrity": 0.0
+            },
+            {
+              "page": 2,
+              "strategy_used": "text",
+              "strategies_evaluated": 1,
+              "amounts_in_text": 49,
+              "coverage": 1.0,
+              "n_fragments": 1,
+              "max_cols": 4,
+              "printed_amount_lines": 25,
+              "rows_with_amount": 60,
+              "row_integrity": 2.4
+            },
+            {
+              "page": 3,
+              "strategy_used": "text",
+              "strategies_evaluated": 1,
+              "amounts_in_text": 33,
+              "coverage": 1.0,
+              "n_fragments": 1,
+              "max_cols": 4,
+              "printed_amount_lines": 18,
+              "rows_with_amount": 47,
+              "row_integrity": 2.611
+            },
+            {
+              "page": 4,
+              "strategy_used": "text",
+              "strategies_evaluated": 1,
+              "amounts_in_text": 35,
+              "coverage": 1.0,
+              "n_fragments": 1,
+              "max_cols": 4,
+              "printed_amount_lines": 18,
+              "rows_with_amount": 52,
+              "row_integrity": 2.889
+            }
+          ],
+          "coverage_mean": 0.75,
+          "coverage_min": 0.0,
+          "pages_below_half": 1,
+          "row_integrity_mean": 1.975,
+          "row_integrity_min": 0.0,
+          "row_integrity_max": 2.889,
+          "pages_inflated": 3,
+          "pages_collapsed": 1,
+          "total_fragments": 4,
+          "max_cols": 4
+        },
+        "adaptive": {
+          "pages": [
+            {
+              "page": 1,
+              "strategy_used": "lines",
+              "strategies_evaluated": 1,
+              "amounts_in_text": 2,
+              "coverage": 1.0,
+              "n_fragments": 1,
+              "max_cols": 4,
+              "printed_amount_lines": 1,
+              "rows_with_amount": 1,
+              "row_integrity": 1.0
+            },
+            {
+              "page": 2,
+              "strategy_used": "lines",
+              "strategies_evaluated": 1,
+              "amounts_in_text": 49,
+              "coverage": 1.0,
+              "n_fragments": 1,
+              "max_cols": 4,
+              "printed_amount_lines": 25,
+              "rows_with_amount": 25,
+              "row_integrity": 1.0
+            },
+            {
+              "page": 3,
+              "strategy_used": "lines",
+              "strategies_evaluated": 1,
+              "amounts_in_text": 33,
+              "coverage": 1.0,
+              "n_fragments": 1,
+              "max_cols": 4,
+              "printed_amount_lines": 18,
+              "rows_with_amount": 18,
+              "row_integrity": 1.0
+            },
+            {
+              "page": 4,
+              "strategy_used": "lines",
+              "strategies_evaluated": 1,
+              "amounts_in_text": 35,
+              "coverage": 1.0,
+              "n_fragments": 2,
+              "max_cols": 4,
+              "printed_amount_lines": 18,
+              "rows_with_amount": 18,
+              "row_integrity": 1.0
+            }
+          ],
+          "coverage_mean": 1.0,
+          "coverage_min": 1.0,
+          "pages_below_half": 0,
+          "row_integrity_mean": 1.0,
+          "row_integrity_min": 1.0,
+          "row_integrity_max": 1.0,
+          "pages_inflated": 0,
+          "pages_collapsed": 0,
+          "total_fragments": 5,
+          "max_cols": 4
+        },
+        "adaptive+derived": {
+          "pages": [
+            {
+              "page": 1,
+              "strategy_used": "lines",
+              "strategies_evaluated": 1,
+              "amounts_in_text": 2,
+              "coverage": 1.0,
+              "n_fragments": 1,
+              "max_cols": 4,
+              "printed_amount_lines": 1,
+              "rows_with_amount": 1,
+              "row_integrity": 1.0
+            },
+            {
+              "page": 2,
+              "strategy_used": "lines",
+              "strategies_evaluated": 1,
+              "amounts_in_text": 49,
+              "coverage": 1.0,
+              "n_fragments": 1,
+              "max_cols": 4,
+              "printed_amount_lines": 25,
+              "rows_with_amount": 25,
+              "row_integrity": 1.0
+            },
+            {
+              "page": 3,
+              "strategy_used": "lines",
+              "strategies_evaluated": 1,
+              "amounts_in_text": 33,
+              "coverage": 1.0,
+              "n_fragments": 1,
+              "max_cols": 4,
+              "printed_amount_lines": 18,
+              "rows_with_amount": 18,
+              "row_integrity": 1.0
+            },
+            {
+              "page": 4,
+              "strategy_used": "lines",
+              "strategies_evaluated": 1,
+              "amounts_in_text": 35,
+              "coverage": 1.0,
+              "n_fragments": 2,
+              "max_cols": 4,
+              "printed_amount_lines": 18,
+              "rows_with_amount": 18,
+              "row_integrity": 1.0
+            }
+          ],
+          "coverage_mean": 1.0,
+          "coverage_min": 1.0,
+          "pages_below_half": 0,
+          "row_integrity_mean": 1.0,
+          "row_integrity_min": 1.0,
+          "row_integrity_max": 1.0,
+          "pages_inflated": 0,
+          "pages_collapsed": 0,
+          "total_fragments": 5,
+          "max_cols": 4
+        }
+      },
+      "n_pdf_pages": 4
+    },
+    {
+      "label": "Yili 2024",
+      "file": "yili_2024.pdf",
+      "pages": [
+        87,
+        88,
+        89,
+        90
+      ],
+      "missing": false,
+      "methods": {
+        "inherited": {
+          "pages": [
+            {
+              "page": 87,
+              "strategy_used": "lines",
+              "strategies_evaluated": 1,
+              "amounts_in_text": 53,
+              "coverage": 1.0,
+              "n_fragments": 1,
+              "max_cols": 4,
+              "printed_amount_lines": 27,
+              "rows_with_amount": 27,
+              "row_integrity": 1.0
+            },
+            {
+              "page": 88,
+              "strategy_used": "lines",
+              "strategies_evaluated": 1,
+              "amounts_in_text": 62,
+              "coverage": 1.0,
+              "n_fragments": 1,
+              "max_cols": 4,
+              "printed_amount_lines": 34,
+              "rows_with_amount": 34,
+              "row_integrity": 1.0
+            },
+            {
+              "page": 89,
+              "strategy_used": "lines",
+              "strategies_evaluated": 1,
+              "amounts_in_text": 43,
+              "coverage": 1.0,
+              "n_fragments": 1,
+              "max_cols": 4,
+              "printed_amount_lines": 22,
+              "rows_with_amount": 22,
+              "row_integrity": 1.0
+            },
+            {
+              "page": 90,
+              "strategy_used": "lines",
+              "strategies_evaluated": 1,
+              "amounts_in_text": 49,
+              "coverage": 1.0,
+              "n_fragments": 1,
+              "max_cols": 4,
+              "printed_amount_lines": 25,
+              "rows_with_amount": 25,
+              "row_integrity": 1.0
+            }
+          ],
+          "coverage_mean": 1.0,
+          "coverage_min": 1.0,
+          "pages_below_half": 0,
+          "row_integrity_mean": 1.0,
+          "row_integrity_min": 1.0,
+          "row_integrity_max": 1.0,
+          "pages_inflated": 0,
+          "pages_collapsed": 0,
+          "total_fragments": 4,
+          "max_cols": 4
+        },
+        "text-only": {
+          "pages": [
+            {
+              "page": 87,
+              "strategy_used": "text",
+              "strategies_evaluated": 1,
+              "amounts_in_text": 53,
+              "coverage": 1.0,
+              "n_fragments": 1,
+              "max_cols": 4,
+              "printed_amount_lines": 27,
+              "rows_with_amount": 62,
+              "row_integrity": 2.296
+            },
+            {
+              "page": 88,
+              "strategy_used": "text",
+              "strategies_evaluated": 1,
+              "amounts_in_text": 62,
+              "coverage": 1.0,
+              "n_fragments": 1,
+              "max_cols": 4,
+              "printed_amount_lines": 34,
+              "rows_with_amount": 78,
+              "row_integrity": 2.294
+            },
+            {
+              "page": 89,
+              "strategy_used": "text",
+              "strategies_evaluated": 1,
+              "amounts_in_text": 43,
+              "coverage": 1.0,
+              "n_fragments": 1,
+              "max_cols": 4,
+              "printed_amount_lines": 22,
+              "rows_with_amount": 51,
+              "row_integrity": 2.318
+            },
+            {
+              "page": 90,
+              "strategy_used": "text",
+              "strategies_evaluated": 1,
+              "amounts_in_text": 49,
+              "coverage": 1.0,
+              "n_fragments": 1,
+              "max_cols": 3,
+              "printed_amount_lines": 25,
+              "rows_with_amount": 61,
+              "row_integrity": 2.44
+            }
+          ],
+          "coverage_mean": 1.0,
+          "coverage_min": 1.0,
+          "pages_below_half": 0,
+          "row_integrity_mean": 2.337,
+          "row_integrity_min": 2.294,
+          "row_integrity_max": 2.44,
+          "pages_inflated": 4,
+          "pages_collapsed": 0,
+          "total_fragments": 4,
+          "max_cols": 4
+        },
+        "adaptive": {
+          "pages": [
+            {
+              "page": 87,
+              "strategy_used": "lines",
+              "strategies_evaluated": 1,
+              "amounts_in_text": 53,
+              "coverage": 1.0,
+              "n_fragments": 1,
+              "max_cols": 4,
+              "printed_amount_lines": 27,
+              "rows_with_amount": 27,
+              "row_integrity": 1.0
+            },
+            {
+              "page": 88,
+              "strategy_used": "lines",
+              "strategies_evaluated": 1,
+              "amounts_in_text": 62,
+              "coverage": 1.0,
+              "n_fragments": 1,
+              "max_cols": 4,
+              "printed_amount_lines": 34,
+              "rows_with_amount": 34,
+              "row_integrity": 1.0
+            },
+            {
+              "page": 89,
+              "strategy_used": "lines",
+              "strategies_evaluated": 1,
+              "amounts_in_text": 43,
+              "coverage": 1.0,
+              "n_fragments": 1,
+              "max_cols": 4,
+              "printed_amount_lines": 22,
+              "rows_with_amount": 22,
+              "row_integrity": 1.0
+            },
+            {
+              "page": 90,
+              "strategy_used": "lines",
+              "strategies_evaluated": 1,
+              "amounts_in_text": 49,
+              "coverage": 1.0,
+              "n_fragments": 1,
+              "max_cols": 4,
+              "printed_amount_lines": 25,
+              "rows_with_amount": 25,
+              "row_integrity": 1.0
+            }
+          ],
+          "coverage_mean": 1.0,
+          "coverage_min": 1.0,
+          "pages_below_half": 0,
+          "row_integrity_mean": 1.0,
+          "row_integrity_min": 1.0,
+          "row_integrity_max": 1.0,
+          "pages_inflated": 0,
+          "pages_collapsed": 0,
+          "total_fragments": 4,
+          "max_cols": 4
+        },
+        "adaptive+derived": {
+          "pages": [
+            {
+              "page": 87,
+              "strategy_used": "lines",
+              "strategies_evaluated": 1,
+              "amounts_in_text": 53,
+              "coverage": 1.0,
+              "n_fragments": 1,
+              "max_cols": 4,
+              "printed_amount_lines": 27,
+              "rows_with_amount": 27,
+              "row_integrity": 1.0
+            },
+            {
+              "page": 88,
+              "strategy_used": "lines",
+              "strategies_evaluated": 1,
+              "amounts_in_text": 62,
+              "coverage": 1.0,
+              "n_fragments": 1,
+              "max_cols": 4,
+              "printed_amount_lines": 34,
+              "rows_with_amount": 34,
+              "row_integrity": 1.0
+            },
+            {
+              "page": 89,
+              "strategy_used": "lines",
+              "strategies_evaluated": 1,
+              "amounts_in_text": 43,
+              "coverage": 1.0,
+              "n_fragments": 1,
+              "max_cols": 4,
+              "printed_amount_lines": 22,
+              "rows_with_amount": 22,
+              "row_integrity": 1.0
+            },
+            {
+              "page": 90,
+              "strategy_used": "lines",
+              "strategies_evaluated": 1,
+              "amounts_in_text": 49,
+              "coverage": 1.0,
+              "n_fragments": 1,
+              "max_cols": 4,
+              "printed_amount_lines": 25,
+              "rows_with_amount": 25,
+              "row_integrity": 1.0
+            }
+          ],
+          "coverage_mean": 1.0,
+          "coverage_min": 1.0,
+          "pages_below_half": 0,
+          "row_integrity_mean": 1.0,
+          "row_integrity_min": 1.0,
+          "row_integrity_max": 1.0,
+          "pages_inflated": 0,
+          "pages_collapsed": 0,
+          "total_fragments": 4,
+          "max_cols": 4
+        }
+      },
+      "n_pdf_pages": 270
+    },
+    {
+      "label": "Wuliangye 2024",
+      "file": "wuliangye_2024.pdf",
+      "pages": [
+        56,
+        57,
+        58,
+        59
+      ],
+      "missing": false,
+      "methods": {
+        "inherited": {
+          "pages": [
+            {
+              "page": 56,
+              "strategy_used": "lines",
+              "strategies_evaluated": 1,
+              "amounts_in_text": 19,
+              "coverage": 1.0,
+              "n_fragments": 1,
+              "max_cols": 9,
+              "printed_amount_lines": 11,
+              "rows_with_amount": 11,
+              "row_integrity": 1.0
+            },
+            {
+              "page": 57,
+              "strategy_used": "lines",
+              "strategies_evaluated": 1,
+              "amounts_in_text": 40,
+              "coverage": 1.0,
+              "n_fragments": 1,
+              "max_cols": 9,
+              "printed_amount_lines": 21,
+              "rows_with_amount": 21,
+              "row_integrity": 1.0
+            },
+            {
+              "page": 58,
+              "strategy_used": "lines",
+              "strategies_evaluated": 1,
+              "amounts_in_text": 26,
+              "coverage": 1.0,
+              "n_fragments": 2,
+              "max_cols": 9,
+              "printed_amount_lines": 14,
+              "rows_with_amount": 14,
+              "row_integrity": 1.0
+            },
+            {
+              "page": 59,
+              "strategy_used": "lines",
+              "strategies_evaluated": 1,
+              "amounts_in_text": 27,
+              "coverage": 1.0,
+              "n_fragments": 1,
+              "max_cols": 9,
+              "printed_amount_lines": 15,
+              "rows_with_amount": 15,
+              "row_integrity": 1.0
+            }
+          ],
+          "coverage_mean": 1.0,
+          "coverage_min": 1.0,
+          "pages_below_half": 0,
+          "row_integrity_mean": 1.0,
+          "row_integrity_min": 1.0,
+          "row_integrity_max": 1.0,
+          "pages_inflated": 0,
+          "pages_collapsed": 0,
+          "total_fragments": 5,
+          "max_cols": 9
+        },
+        "text-only": {
+          "pages": [
+            {
+              "page": 56,
+              "strategy_used": "text",
+              "strategies_evaluated": 1,
+              "amounts_in_text": 19,
+              "coverage": 0.5789,
+              "n_fragments": 1,
+              "max_cols": 2,
+              "printed_amount_lines": 11,
+              "rows_with_amount": 22,
+              "row_integrity": 2.0
+            },
+            {
+              "page": 57,
+              "strategy_used": "text",
+              "strategies_evaluated": 1,
+              "amounts_in_text": 40,
+              "coverage": 1.0,
+              "n_fragments": 1,
+              "max_cols": 3,
+              "printed_amount_lines": 21,
+              "rows_with_amount": 41,
+              "row_integrity": 1.952
+            },
+            {
+              "page": 58,
+              "strategy_used": "text",
+              "strategies_evaluated": 1,
+              "amounts_in_text": 26,
+              "coverage": 1.0,
+              "n_fragments": 1,
+              "max_cols": 2,
+              "printed_amount_lines": 14,
+              "rows_with_amount": 32,
+              "row_integrity": 2.286
+            },
+            {
+              "page": 59,
+              "strategy_used": "text",
+              "strategies_evaluated": 1,
+              "amounts_in_text": 27,
+              "coverage": 1.0,
+              "n_fragments": 1,
+              "max_cols": 3,
+              "printed_amount_lines": 15,
+              "rows_with_amount": 29,
+              "row_integrity": 1.933
+            }
+          ],
+          "coverage_mean": 0.8947,
+          "coverage_min": 0.5789,
+          "pages_below_half": 0,
+          "row_integrity_mean": 2.043,
+          "row_integrity_min": 1.933,
+          "row_integrity_max": 2.286,
+          "pages_inflated": 4,
+          "pages_collapsed": 0,
+          "total_fragments": 4,
+          "max_cols": 3
+        },
+        "adaptive": {
+          "pages": [
+            {
+              "page": 56,
+              "strategy_used": "lines",
+              "strategies_evaluated": 1,
+              "amounts_in_text": 19,
+              "coverage": 1.0,
+              "n_fragments": 1,
+              "max_cols": 9,
+              "printed_amount_lines": 11,
+              "rows_with_amount": 11,
+              "row_integrity": 1.0
+            },
+            {
+              "page": 57,
+              "strategy_used": "lines",
+              "strategies_evaluated": 1,
+              "amounts_in_text": 40,
+              "coverage": 1.0,
+              "n_fragments": 1,
+              "max_cols": 9,
+              "printed_amount_lines": 21,
+              "rows_with_amount": 21,
+              "row_integrity": 1.0
+            },
+            {
+              "page": 58,
+              "strategy_used": "lines",
+              "strategies_evaluated": 1,
+              "amounts_in_text": 26,
+              "coverage": 1.0,
+              "n_fragments": 2,
+              "max_cols": 9,
+              "printed_amount_lines": 14,
+              "rows_with_amount": 14,
+              "row_integrity": 1.0
+            },
+            {
+              "page": 59,
+              "strategy_used": "lines",
+              "strategies_evaluated": 1,
+              "amounts_in_text": 27,
+              "coverage": 1.0,
+              "n_fragments": 1,
+              "max_cols": 9,
+              "printed_amount_lines": 15,
+              "rows_with_amount": 15,
+              "row_integrity": 1.0
+            }
+          ],
+          "coverage_mean": 1.0,
+          "coverage_min": 1.0,
+          "pages_below_half": 0,
+          "row_integrity_mean": 1.0,
+          "row_integrity_min": 1.0,
+          "row_integrity_max": 1.0,
+          "pages_inflated": 0,
+          "pages_collapsed": 0,
+          "total_fragments": 5,
+          "max_cols": 9
+        },
+        "adaptive+derived": {
+          "pages": [
+            {
+              "page": 56,
+              "strategy_used": "lines",
+              "strategies_evaluated": 1,
+              "amounts_in_text": 19,
+              "coverage": 1.0,
+              "n_fragments": 1,
+              "max_cols": 9,
+              "printed_amount_lines": 11,
+              "rows_with_amount": 11,
+              "row_integrity": 1.0
+            },
+            {
+              "page": 57,
+              "strategy_used": "lines",
+              "strategies_evaluated": 1,
+              "amounts_in_text": 40,
+              "coverage": 1.0,
+              "n_fragments": 1,
+              "max_cols": 9,
+              "printed_amount_lines": 21,
+              "rows_with_amount": 21,
+              "row_integrity": 1.0
+            },
+            {
+              "page": 58,
+              "strategy_used": "lines",
+              "strategies_evaluated": 1,
+              "amounts_in_text": 26,
+              "coverage": 1.0,
+              "n_fragments": 2,
+              "max_cols": 9,
+              "printed_amount_lines": 14,
+              "rows_with_amount": 14,
+              "row_integrity": 1.0
+            },
+            {
+              "page": 59,
+              "strategy_used": "lines",
+              "strategies_evaluated": 1,
+              "amounts_in_text": 27,
+              "coverage": 1.0,
+              "n_fragments": 1,
+              "max_cols": 9,
+              "printed_amount_lines": 15,
+              "rows_with_amount": 15,
+              "row_integrity": 1.0
+            }
+          ],
+          "coverage_mean": 1.0,
+          "coverage_min": 1.0,
+          "pages_below_half": 0,
+          "row_integrity_mean": 1.0,
+          "row_integrity_min": 1.0,
+          "row_integrity_max": 1.0,
+          "pages_inflated": 0,
+          "pages_collapsed": 0,
+          "total_fragments": 5,
+          "max_cols": 9
+        }
+      },
+      "n_pdf_pages": 147
+    },
+    {
+      "label": "Vanke 2024",
+      "file": "vanke_2024.pdf",
+      "pages": [
+        151,
+        152,
+        153,
+        154
+      ],
+      "missing": false,
+      "methods": {
+        "inherited": {
+          "pages": [
+            {
+              "page": 151,
+              "strategy_used": "lines",
+              "strategies_evaluated": 1,
+              "amounts_in_text": 51,
+              "coverage": 0.4902,
+              "n_fragments": 1,
+              "max_cols": 2,
+              "printed_amount_lines": 26,
+              "rows_with_amount": 25,
+              "row_integrity": 0.962
+            },
+            {
+              "page": 152,
+              "strategy_used": "lines",
+              "strategies_evaluated": 1,
+              "amounts_in_text": 56,
+              "coverage": 0.5179,
+              "n_fragments": 1,
+              "max_cols": 2,
+              "printed_amount_lines": 30,
+              "rows_with_amount": 29,
+              "row_integrity": 0.967
+            },
+            {
+              "page": 153,
+              "strategy_used": "lines",
+              "strategies_evaluated": 1,
+              "amounts_in_text": 20,
+              "coverage": 0.5,
+              "n_fragments": 1,
+              "max_cols": 2,
+              "printed_amount_lines": 12,
+              "rows_with_amount": 10,
+              "row_integrity": 0.833
+            },
+            {
+              "page": 154,
+              "strategy_used": "lines",
+              "strategies_evaluated": 1,
+              "amounts_in_text": 35,
+              "coverage": 0.5429,
+              "n_fragments": 1,
+              "max_cols": 2,
+              "printed_amount_lines": 21,
+              "rows_with_amount": 19,
+              "row_integrity": 0.905
+            }
+          ],
+          "coverage_mean": 0.5128,
+          "coverage_min": 0.4902,
+          "pages_below_half": 1,
+          "row_integrity_mean": 0.917,
+          "row_integrity_min": 0.833,
+          "row_integrity_max": 0.967,
+          "pages_inflated": 0,
+          "pages_collapsed": 1,
+          "total_fragments": 4,
+          "max_cols": 2
+        },
+        "text-only": {
+          "pages": [
+            {
+              "page": 151,
+              "strategy_used": "text",
+              "strategies_evaluated": 1,
+              "amounts_in_text": 51,
+              "coverage": 1.0,
+              "n_fragments": 1,
+              "max_cols": 4,
+              "printed_amount_lines": 26,
+              "rows_with_amount": 52,
+              "row_integrity": 2.0
+            },
+            {
+              "page": 152,
+              "strategy_used": "text",
+              "strategies_evaluated": 1,
+              "amounts_in_text": 56,
+              "coverage": 1.0,
+              "n_fragments": 1,
+              "max_cols": 4,
+              "printed_amount_lines": 30,
+              "rows_with_amount": 60,
+              "row_integrity": 2.0
+            },
+            {
+              "page": 153,
+              "strategy_used": "text",
+              "strategies_evaluated": 1,
+              "amounts_in_text": 20,
+              "coverage": 1.0,
+              "n_fragments": 1,
+              "max_cols": 4,
+              "printed_amount_lines": 12,
+              "rows_with_amount": 24,
+              "row_integrity": 2.0
+            },
+            {
+              "page": 154,
+              "strategy_used": "text",
+              "strategies_evaluated": 1,
+              "amounts_in_text": 35,
+              "coverage": 1.0,
+              "n_fragments": 1,
+              "max_cols": 4,
+              "printed_amount_lines": 21,
+              "rows_with_amount": 42,
+              "row_integrity": 2.0
+            }
+          ],
+          "coverage_mean": 1.0,
+          "coverage_min": 1.0,
+          "pages_below_half": 0,
+          "row_integrity_mean": 2.0,
+          "row_integrity_min": 2.0,
+          "row_integrity_max": 2.0,
+          "pages_inflated": 4,
+          "pages_collapsed": 0,
+          "total_fragments": 4,
+          "max_cols": 4
+        },
+        "adaptive": {
+          "pages": [
+            {
+              "page": 151,
+              "strategy_used": "mixed",
+              "strategies_evaluated": 3,
+              "amounts_in_text": 51,
+              "coverage": 1.0,
+              "n_fragments": 1,
+              "max_cols": 4,
+              "printed_amount_lines": 26,
+              "rows_with_amount": 26,
+              "row_integrity": 1.0
+            },
+            {
+              "page": 152,
+              "strategy_used": "mixed",
+              "strategies_evaluated": 3,
+              "amounts_in_text": 56,
+              "coverage": 1.0,
+              "n_fragments": 1,
+              "max_cols": 4,
+              "printed_amount_lines": 30,
+              "rows_with_amount": 30,
+              "row_integrity": 1.0
+            },
+            {
+              "page": 153,
+              "strategy_used": "mixed",
+              "strategies_evaluated": 3,
+              "amounts_in_text": 20,
+              "coverage": 1.0,
+              "n_fragments": 1,
+              "max_cols": 4,
+              "printed_amount_lines": 12,
+              "rows_with_amount": 12,
+              "row_integrity": 1.0
+            },
+            {
+              "page": 154,
+              "strategy_used": "mixed",
+              "strategies_evaluated": 3,
+              "amounts_in_text": 35,
+              "coverage": 1.0,
+              "n_fragments": 1,
+              "max_cols": 4,
+              "printed_amount_lines": 21,
+              "rows_with_amount": 21,
+              "row_integrity": 1.0
+            }
+          ],
+          "coverage_mean": 1.0,
+          "coverage_min": 1.0,
+          "pages_below_half": 0,
+          "row_integrity_mean": 1.0,
+          "row_integrity_min": 1.0,
+          "row_integrity_max": 1.0,
+          "pages_inflated": 0,
+          "pages_collapsed": 0,
+          "total_fragments": 4,
+          "max_cols": 4
+        },
+        "adaptive+derived": {
+          "pages": [
+            {
+              "page": 151,
+              "strategy_used": "mixed",
+              "strategies_evaluated": 3,
+              "amounts_in_text": 51,
+              "coverage": 1.0,
+              "n_fragments": 1,
+              "max_cols": 4,
+              "printed_amount_lines": 26,
+              "rows_with_amount": 26,
+              "row_integrity": 1.0
+            },
+            {
+              "page": 152,
+              "strategy_used": "mixed",
+              "strategies_evaluated": 3,
+              "amounts_in_text": 56,
+              "coverage": 1.0,
+              "n_fragments": 1,
+              "max_cols": 4,
+              "printed_amount_lines": 30,
+              "rows_with_amount": 30,
+              "row_integrity": 1.0
+            },
+            {
+              "page": 153,
+              "strategy_used": "mixed",
+              "strategies_evaluated": 3,
+              "amounts_in_text": 20,
+              "coverage": 1.0,
+              "n_fragments": 1,
+              "max_cols": 4,
+              "printed_amount_lines": 12,
+              "rows_with_amount": 12,
+              "row_integrity": 1.0
+            },
+            {
+              "page": 154,
+              "strategy_used": "mixed",
+              "strategies_evaluated": 3,
+              "amounts_in_text": 35,
+              "coverage": 1.0,
+              "n_fragments": 1,
+              "max_cols": 4,
+              "printed_amount_lines": 21,
+              "rows_with_amount": 21,
+              "row_integrity": 1.0
+            }
+          ],
+          "coverage_mean": 1.0,
+          "coverage_min": 1.0,
+          "pages_below_half": 0,
+          "row_integrity_mean": 1.0,
+          "row_integrity_min": 1.0,
+          "row_integrity_max": 1.0,
+          "pages_inflated": 0,
+          "pages_collapsed": 0,
+          "total_fragments": 4,
+          "max_cols": 4
+        }
+      },
+      "n_pdf_pages": 327
+    },
+    {
+      "label": "Gree 2024",
+      "file": "gree_2024.pdf",
+      "pages": [
+        111,
+        112,
+        117,
+        118
+      ],
+      "missing": false,
+      "methods": {
+        "inherited": {
+          "pages": [
+            {
+              "page": 111,
+              "strategy_used": "lines",
+              "strategies_evaluated": 1,
+              "amounts_in_text": 62,
+              "coverage": 0.4839,
+              "n_fragments": 1,
+              "max_cols": 2,
+              "printed_amount_lines": 32,
+              "rows_with_amount": 1,
+              "row_integrity": 0.031
+            },
+            {
+              "page": 112,
+              "strategy_used": "lines",
+              "strategies_evaluated": 1,
+              "amounts_in_text": 66,
+              "coverage": 0.5,
+              "n_fragments": 1,
+              "max_cols": 2,
+              "printed_amount_lines": 33,
+              "rows_with_amount": 1,
+              "row_integrity": 0.03
+            },
+            {
+              "page": 117,
+              "strategy_used": "lines",
+              "strategies_evaluated": 1,
+              "amounts_in_text": 46,
+              "coverage": 0.5,
+              "n_fragments": 1,
+              "max_cols": 2,
+              "printed_amount_lines": 23,
+              "rows_with_amount": 1,
+              "row_integrity": 0.043
+            },
+            {
+              "page": 118,
+              "strategy_used": "lines",
+              "strategies_evaluated": 1,
+              "amounts_in_text": 50,
+              "coverage": 0.5,
+              "n_fragments": 1,
+              "max_cols": 2,
+              "printed_amount_lines": 26,
+              "rows_with_amount": 1,
+              "row_integrity": 0.038
+            }
+          ],
+          "coverage_mean": 0.496,
+          "coverage_min": 0.4839,
+          "pages_below_half": 1,
+          "row_integrity_mean": 0.035,
+          "row_integrity_min": 0.03,
+          "row_integrity_max": 0.043,
+          "pages_inflated": 0,
+          "pages_collapsed": 4,
+          "total_fragments": 4,
+          "max_cols": 2
+        },
+        "text-only": {
+          "pages": [
+            {
+              "page": 111,
+              "strategy_used": "text",
+              "strategies_evaluated": 1,
+              "amounts_in_text": 62,
+              "coverage": 1.0,
+              "n_fragments": 1,
+              "max_cols": 4,
+              "printed_amount_lines": 32,
+              "rows_with_amount": 63,
+              "row_integrity": 1.969
+            },
+            {
+              "page": 112,
+              "strategy_used": "text",
+              "strategies_evaluated": 1,
+              "amounts_in_text": 66,
+              "coverage": 1.0,
+              "n_fragments": 1,
+              "max_cols": 4,
+              "printed_amount_lines": 33,
+              "rows_with_amount": 33,
+              "row_integrity": 1.0
+            },
+            {
+              "page": 117,
+              "strategy_used": "text",
+              "strategies_evaluated": 1,
+              "amounts_in_text": 46,
+              "coverage": 1.0,
+              "n_fragments": 1,
+              "max_cols": 4,
+              "printed_amount_lines": 23,
+              "rows_with_amount": 42,
+              "row_integrity": 1.826
+            },
+            {
+              "page": 118,
+              "strategy_used": "text",
+              "strategies_evaluated": 1,
+              "amounts_in_text": 50,
+              "coverage": 1.0,
+              "n_fragments": 1,
+              "max_cols": 3,
+              "printed_amount_lines": 26,
+              "rows_with_amount": 51,
+              "row_integrity": 1.962
+            }
+          ],
+          "coverage_mean": 1.0,
+          "coverage_min": 1.0,
+          "pages_below_half": 0,
+          "row_integrity_mean": 1.689,
+          "row_integrity_min": 1.0,
+          "row_integrity_max": 1.969,
+          "pages_inflated": 3,
+          "pages_collapsed": 0,
+          "total_fragments": 4,
+          "max_cols": 4
+        },
+        "adaptive": {
+          "pages": [
+            {
+              "page": 111,
+              "strategy_used": "text",
+              "strategies_evaluated": 3,
+              "amounts_in_text": 62,
+              "coverage": 1.0,
+              "n_fragments": 1,
+              "max_cols": 4,
+              "printed_amount_lines": 32,
+              "rows_with_amount": 63,
+              "row_integrity": 1.969
+            },
+            {
+              "page": 112,
+              "strategy_used": "text",
+              "strategies_evaluated": 2,
+              "amounts_in_text": 66,
+              "coverage": 1.0,
+              "n_fragments": 1,
+              "max_cols": 4,
+              "printed_amount_lines": 33,
+              "rows_with_amount": 33,
+              "row_integrity": 1.0
+            },
+            {
+              "page": 117,
+              "strategy_used": "text",
+              "strategies_evaluated": 3,
+              "amounts_in_text": 46,
+              "coverage": 1.0,
+              "n_fragments": 1,
+              "max_cols": 4,
+              "printed_amount_lines": 23,
+              "rows_with_amount": 42,
+              "row_integrity": 1.826
+            },
+            {
+              "page": 118,
+              "strategy_used": "text",
+              "strategies_evaluated": 3,
+              "amounts_in_text": 50,
+              "coverage": 1.0,
+              "n_fragments": 1,
+              "max_cols": 3,
+              "printed_amount_lines": 26,
+              "rows_with_amount": 51,
+              "row_integrity": 1.962
+            }
+          ],
+          "coverage_mean": 1.0,
+          "coverage_min": 1.0,
+          "pages_below_half": 0,
+          "row_integrity_mean": 1.689,
+          "row_integrity_min": 1.0,
+          "row_integrity_max": 1.969,
+          "pages_inflated": 3,
+          "pages_collapsed": 0,
+          "total_fragments": 4,
+          "max_cols": 4
+        },
+        "adaptive+derived": {
+          "pages": [
+            {
+              "page": 111,
+              "strategy_used": "derived",
+              "strategies_evaluated": 4,
+              "amounts_in_text": 62,
+              "coverage": 1.0,
+              "n_fragments": 1,
+              "max_cols": 4,
+              "printed_amount_lines": 32,
+              "rows_with_amount": 38,
+              "row_integrity": 1.188
+            },
+            {
+              "page": 112,
+              "strategy_used": "text",
+              "strategies_evaluated": 2,
+              "amounts_in_text": 66,
+              "coverage": 1.0,
+              "n_fragments": 1,
+              "max_cols": 4,
+              "printed_amount_lines": 33,
+              "rows_with_amount": 33,
+              "row_integrity": 1.0
+            },
+            {
+              "page": 117,
+              "strategy_used": "text",
+              "strategies_evaluated": 4,
+              "amounts_in_text": 46,
+              "coverage": 1.0,
+              "n_fragments": 1,
+              "max_cols": 4,
+              "printed_amount_lines": 23,
+              "rows_with_amount": 42,
+              "row_integrity": 1.826
+            },
+            {
+              "page": 118,
+              "strategy_used": "text",
+              "strategies_evaluated": 4,
+              "amounts_in_text": 50,
+              "coverage": 1.0,
+              "n_fragments": 1,
+              "max_cols": 3,
+              "printed_amount_lines": 26,
+              "rows_with_amount": 51,
+              "row_integrity": 1.962
+            }
+          ],
+          "coverage_mean": 1.0,
+          "coverage_min": 1.0,
+          "pages_below_half": 0,
+          "row_integrity_mean": 1.494,
+          "row_integrity_min": 1.0,
+          "row_integrity_max": 1.962,
+          "pages_inflated": 2,
+          "pages_collapsed": 0,
+          "total_fragments": 4,
+          "max_cols": 4
+        }
+      },
+      "n_pdf_pages": 248
+    }
+  ]
+}

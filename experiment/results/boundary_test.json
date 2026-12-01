@@ -1,0 +1,711 @@
+{
+  "gate": 0.98,
+  "methods": {
+    "inherited": {
+      "vocabulary": [
+        "合并资产负债表",
+        "母公司资产负债表"
+      ],
+      "reports": [
+        {
+          "label": "Moutai 2024 (in-domain)",
+          "pages": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "fragments": [
+            {
+              "page": 1,
+              "table_index": 1,
+              "title": "合并资产负债表",
+              "continuation": false,
+              "detected_scope": "consolidated",
+              "inherited": false,
+              "scope": "consolidated",
+              "n_rows": 4,
+              "n_cols": 4
+            },
+            {
+              "page": 2,
+              "table_index": 1,
+              "title": null,
+              "continuation": false,
+              "detected_scope": null,
+              "inherited": true,
+              "scope": "consolidated",
+              "n_rows": 48,
+              "n_cols": 4
+            },
+            {
+              "page": 3,
+              "table_index": 1,
+              "title": null,
+              "continuation": false,
+              "detected_scope": null,
+              "inherited": true,
+              "scope": "consolidated",
+              "n_rows": 48,
+              "n_cols": 4
+            },
+            {
+              "page": 4,
+              "table_index": 1,
+              "title": null,
+              "continuation": false,
+              "detected_scope": null,
+              "inherited": true,
+              "scope": "consolidated",
+              "n_rows": 5,
+              "n_cols": 4
+            },
+            {
+              "page": 4,
+              "table_index": 2,
+              "title": "母公司资产负债表",
+              "continuation": false,
+              "detected_scope": "parent",
+              "inherited": false,
+              "scope": "parent",
+              "n_rows": 32,
+              "n_cols": 4
+            }
+          ],
+          "result": {
+            "fragments": 5,
+            "correct": 5,
+            "accuracy": 1.0,
+            "errors": [],
+            "false_merges": 0
+          }
+        },
+        {
+          "label": "Yili 2024",
+          "pages": [
+            87,
+            88,
+            89,
+            90
+          ],
+          "fragments": [
+            {
+              "page": 87,
+              "table_index": 1,
+              "title": "合并资产负债表",
+              "continuation": false,
+              "detected_scope": "consolidated",
+              "inherited": false,
+              "scope": "consolidated",
+              "n_rows": 49,
+              "n_cols": 4
+            },
+            {
+              "page": 88,
+              "table_index": 1,
+              "title": null,
+              "continuation": false,
+              "detected_scope": null,
+              "inherited": true,
+              "scope": "consolidated",
+              "n_rows": 56,
+              "n_cols": 4
+            },
+            {
+              "page": 89,
+              "table_index": 1,
+              "title": "母公司资产负债表",
+              "continuation": false,
+              "detected_scope": "parent",
+              "inherited": false,
+              "scope": "parent",
+              "n_rows": 42,
+              "n_cols": 4
+            },
+            {
+              "page": 90,
+              "table_index": 1,
+              "title": null,
+              "continuation": false,
+              "detected_scope": null,
+              "inherited": true,
+              "scope": "parent",
+              "n_rows": 44,
+              "n_cols": 4
+            }
+          ],
+          "result": {
+            "fragments": 4,
+            "correct": 4,
+            "accuracy": 1.0,
+            "errors": [],
+            "false_merges": 0
+          }
+        },
+        {
+          "label": "Wuliangye 2024",
+          "pages": [
+            56,
+            57,
+            58,
+            59
+          ],
+          "fragments": [
+            {
+              "page": 56,
+              "table_index": 1,
+              "title": "合并资产负债表",
+              "continuation": false,
+              "detected_scope": "consolidated",
+              "inherited": false,
+              "scope": "consolidated",
+              "n_rows": 34,
+              "n_cols": 9
+            },
+            {
+              "page": 57,
+              "table_index": 1,
+              "title": null,
+              "continuation": false,
+              "detected_scope": null,
+              "inherited": true,
+              "scope": "consolidated",
+              "n_rows": 40,
+              "n_cols": 9
+            },
+            {
+              "page": 58,
+              "table_index": 1,
+              "title": null,
+              "continuation": false,
+              "detected_scope": null,
+              "inherited": true,
+              "scope": "consolidated",
+              "n_rows": 31,
+              "n_cols": 9
+            },
+            {
+              "page": 58,
+              "table_index": 2,
+              "title": "母公司资产负债表",
+              "continuation": false,
+              "detected_scope": "parent",
+              "inherited": false,
+              "scope": "parent",
+              "n_rows": 6,
+              "n_cols": 9
+            },
+            {
+              "page": 59,
+              "table_index": 1,
+              "title": null,
+              "continuation": false,
+              "detected_scope": null,
+              "inherited": true,
+              "scope": "parent",
+              "n_rows": 42,
+              "n_cols": 9
+            }
+          ],
+          "result": {
+            "fragments": 5,
+            "correct": 5,
+            "accuracy": 1.0,
+            "errors": [],
+            "false_merges": 0
+          }
+        },
+        {
+          "label": "Vanke 2024",
+          "pages": [
+            151,
+            152,
+            153,
+            154
+          ],
+          "fragments": [
+            {
+              "page": 151,
+              "table_index": 1,
+              "title": "合并资产负债表",
+              "continuation": false,
+              "detected_scope": "consolidated",
+              "inherited": false,
+              "scope": "consolidated",
+              "n_rows": 59,
+              "n_cols": 4
+            },
+            {
+              "page": 152,
+              "table_index": 1,
+              "title": "合并资产负债表",
+              "continuation": true,
+              "detected_scope": "consolidated",
+              "inherited": false,
+              "scope": "consolidated",
+              "n_rows": 75,
+              "n_cols": 4
+            },
+            {
+              "page": 153,
+              "table_index": 1,
+              "title": "母公司资产负债表",
+              "continuation": false,
+              "detected_scope": "parent",
+              "inherited": false,
+              "scope": "parent",
+              "n_rows": 31,
+              "n_cols": 4
+            },
+            {
+              "page": 154,
+              "table_index": 1,
+              "title": "母公司资产负债表",
+              "continuation": true,
+              "detected_scope": "parent",
+              "inherited": false,
+              "scope": "parent",
+              "n_rows": 57,
+              "n_cols": 4
+            }
+          ],
+          "result": {
+            "fragments": 4,
+            "correct": 4,
+            "accuracy": 1.0,
+            "errors": [],
+            "false_merges": 0
+          }
+        },
+        {
+          "label": "Gree 2024",
+          "pages": [
+            111,
+            112,
+            117,
+            118
+          ],
+          "fragments": [
+            {
+              "page": 111,
+              "table_index": 1,
+              "title": "合并资产负债表",
+              "continuation": false,
+              "detected_scope": "consolidated",
+              "inherited": false,
+              "scope": "consolidated",
+              "n_rows": 81,
+              "n_cols": 4
+            },
+            {
+              "page": 112,
+              "table_index": 1,
+              "title": "合并资产负债表",
+              "continuation": true,
+              "detected_scope": "consolidated",
+              "inherited": false,
+              "scope": "consolidated",
+              "n_rows": 73,
+              "n_cols": 4
+            },
+            {
+              "page": 117,
+              "table_index": 1,
+              "title": null,
+              "continuation": false,
+              "detected_scope": null,
+              "inherited": true,
+              "scope": "consolidated",
+              "n_rows": 75,
+              "n_cols": 4
+            },
+            {
+              "page": 118,
+              "table_index": 1,
+              "title": null,
+              "continuation": false,
+              "detected_scope": null,
+              "inherited": true,
+              "scope": "consolidated",
+              "n_rows": 91,
+              "n_cols": 3
+            }
+          ],
+          "result": {
+            "fragments": 4,
+            "correct": 2,
+            "accuracy": 0.5,
+            "errors": [
+              {
+                "page": 117,
+                "table_index": 1,
+                "got": "consolidated",
+                "want": "parent"
+              },
+              {
+                "page": 118,
+                "table_index": 1,
+                "got": "consolidated",
+                "want": "parent"
+              }
+            ],
+            "false_merges": 1
+          }
+        }
+      ],
+      "fragments": 22,
+      "correct": 20,
+      "accuracy": 0.9091,
+      "false_merges": 1
+    },
+    "extended": {
+      "vocabulary": [
+        "公司资产负债表",
+        "合并利润表",
+        "合并现金流量表",
+        "合并资产负债表",
+        "母公司利润表",
+        "母公司现金流量表",
+        "母公司资产负债表"
+      ],
+      "reports": [
+        {
+          "label": "Moutai 2024 (in-domain)",
+          "pages": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "fragments": [
+            {
+              "page": 1,
+              "table_index": 1,
+              "title": "合并资产负债表",
+              "continuation": false,
+              "detected_scope": "consolidated",
+              "inherited": false,
+              "scope": "consolidated",
+              "n_rows": 4,
+              "n_cols": 4
+            },
+            {
+              "page": 2,
+              "table_index": 1,
+              "title": null,
+              "continuation": false,
+              "detected_scope": null,
+              "inherited": true,
+              "scope": "consolidated",
+              "n_rows": 48,
+              "n_cols": 4
+            },
+            {
+              "page": 3,
+              "table_index": 1,
+              "title": null,
+              "continuation": false,
+              "detected_scope": null,
+              "inherited": true,
+              "scope": "consolidated",
+              "n_rows": 48,
+              "n_cols": 4
+            },
+            {
+              "page": 4,
+              "table_index": 1,
+              "title": null,
+              "continuation": false,
+              "detected_scope": null,
+              "inherited": true,
+              "scope": "consolidated",
+              "n_rows": 5,
+              "n_cols": 4
+            },
+            {
+              "page": 4,
+              "table_index": 2,
+              "title": "母公司资产负债表",
+              "continuation": false,
+              "detected_scope": "parent",
+              "inherited": false,
+              "scope": "parent",
+              "n_rows": 32,
+              "n_cols": 4
+            }
+          ],
+          "result": {
+            "fragments": 5,
+            "correct": 5,
+            "accuracy": 1.0,
+            "errors": [],
+            "false_merges": 0
+          }
+        },
+        {
+          "label": "Yili 2024",
+          "pages": [
+            87,
+            88,
+            89,
+            90
+          ],
+          "fragments": [
+            {
+              "page": 87,
+              "table_index": 1,
+              "title": "合并资产负债表",
+              "continuation": false,
+              "detected_scope": "consolidated",
+              "inherited": false,
+              "scope": "consolidated",
+              "n_rows": 49,
+              "n_cols": 4
+            },
+            {
+              "page": 88,
+              "table_index": 1,
+              "title": null,
+              "continuation": false,
+              "detected_scope": null,
+              "inherited": true,
+              "scope": "consolidated",
+              "n_rows": 56,
+              "n_cols": 4
+            },
+            {
+              "page": 89,
+              "table_index": 1,
+              "title": "母公司资产负债表",
+              "continuation": false,
+              "detected_scope": "parent",
+              "inherited": false,
+              "scope": "parent",
+              "n_rows": 42,
+              "n_cols": 4
+            },
+            {
+              "page": 90,
+              "table_index": 1,
+              "title": null,
+              "continuation": false,
+              "detected_scope": null,
+              "inherited": true,
+              "scope": "parent",
+              "n_rows": 44,
+              "n_cols": 4
+            }
+          ],
+          "result": {
+            "fragments": 4,
+            "correct": 4,
+            "accuracy": 1.0,
+            "errors": [],
+            "false_merges": 0
+          }
+        },
+        {
+          "label": "Wuliangye 2024",
+          "pages": [
+            56,
+            57,
+            58,
+            59
+          ],
+          "fragments": [
+            {
+              "page": 56,
+              "table_index": 1,
+              "title": "合并资产负债表",
+              "continuation": false,
+              "detected_scope": "consolidated",
+              "inherited": false,
+              "scope": "consolidated",
+              "n_rows": 34,
+              "n_cols": 9
+            },
+            {
+              "page": 57,
+              "table_index": 1,
+              "title": null,
+              "continuation": false,
+              "detected_scope": null,
+              "inherited": true,
+              "scope": "consolidated",
+              "n_rows": 40,
+              "n_cols": 9
+            },
+            {
+              "page": 58,
+              "table_index": 1,
+              "title": null,
+              "continuation": false,
+              "detected_scope": null,
+              "inherited": true,
+              "scope": "consolidated",
+              "n_rows": 31,
+              "n_cols": 9
+            },
+            {
+              "page": 58,
+              "table_index": 2,
+              "title": "母公司资产负债表",
+              "continuation": false,
+              "detected_scope": "parent",
+              "inherited": false,
+              "scope": "parent",
+              "n_rows": 6,
+              "n_cols": 9
+            },
+            {
+              "page": 59,
+              "table_index": 1,
+              "title": null,
+              "continuation": false,
+              "detected_scope": null,
+              "inherited": true,
+              "scope": "parent",
+              "n_rows": 42,
+              "n_cols": 9
+            }
+          ],
+          "result": {
+            "fragments": 5,
+            "correct": 5,
+            "accuracy": 1.0,
+            "errors": [],
+            "false_merges": 0
+          }
+        },
+        {
+          "label": "Vanke 2024",
+          "pages": [
+            151,
+            152,
+            153,
+            154
+          ],
+          "fragments": [
+            {
+              "page": 151,
+              "table_index": 1,
+              "title": "合并资产负债表",
+              "continuation": false,
+              "detected_scope": "consolidated",
+              "inherited": false,
+              "scope": "consolidated",
+              "n_rows": 59,
+              "n_cols": 4
+            },
+            {
+              "page": 152,
+              "table_index": 1,
+              "title": "合并资产负债表",
+              "continuation": true,
+              "detected_scope": "consolidated",
+              "inherited": false,
+              "scope": "consolidated",
+              "n_rows": 75,
+              "n_cols": 4
+            },
+            {
+              "page": 153,
+              "table_index": 1,
+              "title": "母公司资产负债表",
+              "continuation": false,
+              "detected_scope": "parent",
+              "inherited": false,
+              "scope": "parent",
+              "n_rows": 31,
+              "n_cols": 4
+            },
+            {
+              "page": 154,
+              "table_index": 1,
+              "title": "母公司资产负债表",
+              "continuation": true,
+              "detected_scope": "parent",
+              "inherited": false,
+              "scope": "parent",
+              "n_rows": 57,
+              "n_cols": 4
+            }
+          ],
+          "result": {
+            "fragments": 4,
+            "correct": 4,
+            "accuracy": 1.0,
+            "errors": [],
+            "false_merges": 0
+          }
+        },
+        {
+          "label": "Gree 2024",
+          "pages": [
+            111,
+            112,
+            117,
+            118
+          ],
+          "fragments": [
+            {
+              "page": 111,
+              "table_index": 1,
+              "title": "合并资产负债表",
+              "continuation": false,
+              "detected_scope": "consolidated",
+              "inherited": false,
+              "scope": "consolidated",
+              "n_rows": 81,
+              "n_cols": 4
+            },
+            {
+              "page": 112,
+              "table_index": 1,
+              "title": "合并资产负债表",
+              "continuation": true,
+              "detected_scope": "consolidated",
+              "inherited": false,
+              "scope": "consolidated",
+              "n_rows": 73,
+              "n_cols": 4
+            },
+            {
+              "page": 117,
+              "table_index": 1,
+              "title": "公司资产负债表",
+              "continuation": false,
+              "detected_scope": "parent",
+              "inherited": false,
+              "scope": "parent",
+              "n_rows": 75,
+              "n_cols": 4
+            },
+            {
+              "page": 118,
+              "table_index": 1,
+              "title": "公司资产负债表",
+              "continuation": true,
+              "detected_scope": "parent",
+              "inherited": false,
+              "scope": "parent",
+              "n_rows": 91,
+              "n_cols": 3
+            }
+          ],
+          "result": {
+            "fragments": 4,
+            "correct": 4,
+            "accuracy": 1.0,
+            "errors": [],
+            "false_merges": 0
+          }
+        }
+      ],
+      "fragments": 22,
+      "correct": 22,
+      "accuracy": 1.0,
+      "false_merges": 0
+    }
+  }
+}

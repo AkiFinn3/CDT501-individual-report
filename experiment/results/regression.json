@@ -1,0 +1,78 @@
+{
+  "file": "moutai_2024_excerpt.pdf",
+  "pages": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "inherited_shape": [
+    [
+      1,
+      4,
+      4,
+      "lines"
+    ],
+    [
+      2,
+      48,
+      4,
+      "lines"
+    ],
+    [
+      3,
+      48,
+      4,
+      "lines"
+    ],
+    [
+      4,
+      5,
+      4,
+      "lines"
+    ],
+    [
+      4,
+      32,
+      4,
+      "lines"
+    ]
+  ],
+  "adaptive_shape": [
+    [
+      1,
+      4,
+      4,
+      "lines"
+    ],
+    [
+      2,
+      48,
+      4,
+      "lines"
+    ],
+    [
+      3,
+      48,
+      4,
+      "lines"
+    ],
+    [
+      4,
+      5,
+      4,
+      "lines"
+    ],
+    [
+      4,
+      32,
+      4,
+      "lines"
+    ]
+  ],
+  "differences": [],
+  "n_differences": 0,
+  "identical": true,
+  "tolerance_pt": 0.5,
+  "verdict": "PASS"
+}

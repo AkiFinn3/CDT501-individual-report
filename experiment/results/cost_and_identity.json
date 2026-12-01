@@ -1,0 +1,603 @@
+{
+  "repeats": 5,
+  "coverage_gate": 0.98,
+  "cost": {
+    "inherited": [
+      {
+        "label": "Moutai 2024 (in-domain)",
+        "pages": 4,
+        "repeats": 5,
+        "ms_samples": [
+          373.28,
+          373.23,
+          371.48,
+          409.84,
+          374.6
+        ],
+        "ms_mean": 380.49,
+        "ms_sd": 16.45,
+        "ms_per_page": 95.12
+      },
+      {
+        "label": "Yili 2024",
+        "pages": 2,
+        "repeats": 5,
+        "ms_samples": [
+          231.29,
+          232.2,
+          229.97,
+          232.8,
+          231.29
+        ],
+        "ms_mean": 231.51,
+        "ms_sd": 1.07,
+        "ms_per_page": 115.75
+      },
+      {
+        "label": "Wuliangye 2024",
+        "pages": 3,
+        "repeats": 5,
+        "ms_samples": [
+          319.67,
+          320.27,
+          329.84,
+          320.52,
+          426.71
+        ],
+        "ms_mean": 343.4,
+        "ms_sd": 46.76,
+        "ms_per_page": 114.47
+      },
+      {
+        "label": "Vanke 2024",
+        "pages": 2,
+        "repeats": 5,
+        "ms_samples": [
+          92.34,
+          93.11,
+          124.16,
+          92.72,
+          93.12
+        ],
+        "ms_mean": 99.09,
+        "ms_sd": 14.02,
+        "ms_per_page": 49.55
+      },
+      {
+        "label": "Gree 2024",
+        "pages": 2,
+        "repeats": 5,
+        "ms_samples": [
+          17.26,
+          17.26,
+          16.68,
+          20.05,
+          17.06
+        ],
+        "ms_mean": 17.66,
+        "ms_sd": 1.36,
+        "ms_per_page": 8.83
+      }
+    ],
+    "adaptive": [
+      {
+        "label": "Moutai 2024 (in-domain)",
+        "pages": 4,
+        "repeats": 5,
+        "ms_samples": [
+          385.81,
+          450.88,
+          371.82,
+          374.35,
+          374.05
+        ],
+        "ms_mean": 391.38,
+        "ms_sd": 33.71,
+        "ms_per_page": 97.85
+      },
+      {
+        "label": "Yili 2024",
+        "pages": 2,
+        "repeats": 5,
+        "ms_samples": [
+          232.75,
+          232.8,
+          422.69,
+          258.97,
+          241.78
+        ],
+        "ms_mean": 277.8,
+        "ms_sd": 81.7,
+        "ms_per_page": 138.9
+      },
+      {
+        "label": "Wuliangye 2024",
+        "pages": 3,
+        "repeats": 5,
+        "ms_samples": [
+          320.51,
+          318.57,
+          320.13,
+          342.95,
+          336.95
+        ],
+        "ms_mean": 327.82,
+        "ms_sd": 11.3,
+        "ms_per_page": 109.27
+      },
+      {
+        "label": "Vanke 2024",
+        "pages": 2,
+        "repeats": 5,
+        "ms_samples": [
+          645.24,
+          670.23,
+          641.44,
+          643.94,
+          662.74
+        ],
+        "ms_mean": 652.72,
+        "ms_sd": 12.92,
+        "ms_per_page": 326.36
+      },
+      {
+        "label": "Gree 2024",
+        "pages": 2,
+        "repeats": 5,
+        "ms_samples": [
+          482.55,
+          480.07,
+          481.6,
+          480.46,
+          516.57
+        ],
+        "ms_mean": 488.25,
+        "ms_sd": 15.86,
+        "ms_per_page": 244.13
+      }
+    ]
+  },
+  "identity": {
+    "inherited": [
+      {
+        "label": "Moutai 2024 (in-domain)",
+        "statements": [
+          {
+            "scope": "consolidated",
+            "pages": [
+              1,
+              2,
+              3,
+              4
+            ],
+            "pages_detail": [
+              {
+                "page": 1,
+                "strategy": "lines",
+                "found": {}
+              },
+              {
+                "page": 2,
+                "strategy": "lines",
+                "found": {
+                  "assets": "298944579918.70"
+                }
+              },
+              {
+                "page": 3,
+                "strategy": "lines",
+                "found": {
+                  "liabilities": "56933264798.10"
+                }
+              },
+              {
+                "page": 4,
+                "strategy": "lines",
+                "found": {
+                  "equity": "242011315120.60"
+                }
+              }
+            ],
+            "totals": {
+              "assets": "298944579918.70",
+              "liabilities": "56933264798.10",
+              "equity": "242011315120.60"
+            },
+            "difference": "0.00",
+            "status": "pass"
+          }
+        ]
+      },
+      {
+        "label": "Yili 2024",
+        "statements": [
+          {
+            "scope": "consolidated",
+            "pages": [
+              87,
+              88
+            ],
+            "pages_detail": [
+              {
+                "page": 87,
+                "strategy": "lines",
+                "found": {
+                  "assets": "153718003927.97"
+                }
+              },
+              {
+                "page": 88,
+                "strategy": "lines",
+                "found": {
+                  "liabilities": "96710353251.06",
+                  "equity": "57007650676.91"
+                }
+              }
+            ],
+            "totals": {
+              "assets": "153718003927.97",
+              "liabilities": "96710353251.06",
+              "equity": "57007650676.91"
+            },
+            "difference": "0.00",
+            "status": "pass"
+          }
+        ]
+      },
+      {
+        "label": "Wuliangye 2024",
+        "statements": [
+          {
+            "scope": "consolidated",
+            "pages": [
+              56,
+              57,
+              58
+            ],
+            "pages_detail": [
+              {
+                "page": 56,
+                "strategy": "lines",
+                "found": {}
+              },
+              {
+                "page": 57,
+                "strategy": "lines",
+                "found": {
+                  "assets": "188252218704.17"
+                }
+              },
+              {
+                "page": 58,
+                "strategy": "lines",
+                "found": {
+                  "liabilities": "51857424971.48",
+                  "equity": "136394793732.69"
+                }
+              }
+            ],
+            "totals": {
+              "assets": "188252218704.17",
+              "liabilities": "51857424971.48",
+              "equity": "136394793732.69"
+            },
+            "difference": "0.00",
+            "status": "pass"
+          }
+        ]
+      },
+      {
+        "label": "Vanke 2024",
+        "statements": [
+          {
+            "scope": "consolidated",
+            "pages": [
+              151,
+              152
+            ],
+            "pages_detail": [
+              {
+                "page": 151,
+                "strategy": "lines",
+                "found": {}
+              },
+              {
+                "page": 152,
+                "strategy": "lines",
+                "found": {}
+              }
+            ],
+            "totals": {},
+            "difference": null,
+            "status": "insufficient"
+          }
+        ]
+      },
+      {
+        "label": "Gree 2024",
+        "statements": [
+          {
+            "scope": "consolidated",
+            "pages": [
+              111,
+              112
+            ],
+            "pages_detail": [
+              {
+                "page": 111,
+                "strategy": "lines",
+                "found": {}
+              },
+              {
+                "page": 112,
+                "strategy": "lines",
+                "found": {}
+              }
+            ],
+            "totals": {},
+            "difference": null,
+            "status": "insufficient"
+          }
+        ]
+      }
+    ],
+    "adaptive": [
+      {
+        "label": "Moutai 2024 (in-domain)",
+        "statements": [
+          {
+            "scope": "consolidated",
+            "pages": [
+              1,
+              2,
+              3,
+              4
+            ],
+            "pages_detail": [
+              {
+                "page": 1,
+                "strategy": "lines",
+                "found": {}
+              },
+              {
+                "page": 2,
+                "strategy": "lines",
+                "found": {
+                  "assets": "298944579918.70"
+                }
+              },
+              {
+                "page": 3,
+                "strategy": "lines",
+                "found": {
+                  "liabilities": "56933264798.10"
+                }
+              },
+              {
+                "page": 4,
+                "strategy": "lines",
+                "found": {
+                  "equity": "242011315120.60"
+                }
+              }
+            ],
+            "totals": {
+              "assets": "298944579918.70",
+              "liabilities": "56933264798.10",
+              "equity": "242011315120.60"
+            },
+            "difference": "0.00",
+            "status": "pass"
+          }
+        ]
+      },
+      {
+        "label": "Yili 2024",
+        "statements": [
+          {
+            "scope": "consolidated",
+            "pages": [
+              87,
+              88
+            ],
+            "pages_detail": [
+              {
+                "page": 87,
+                "strategy": "lines",
+                "found": {
+                  "assets": "153718003927.97"
+                }
+              },
+              {
+                "page": 88,
+                "strategy": "lines",
+                "found": {
+                  "liabilities": "96710353251.06",
+                  "equity": "57007650676.91"
+                }
+              }
+            ],
+            "totals": {
+              "assets": "153718003927.97",
+              "liabilities": "96710353251.06",
+              "equity": "57007650676.91"
+            },
+            "difference": "0.00",
+            "status": "pass"
+          }
+        ]
+      },
+      {
+        "label": "Wuliangye 2024",
+        "statements": [
+          {
+            "scope": "consolidated",
+            "pages": [
+              56,
+              57,
+              58
+            ],
+            "pages_detail": [
+              {
+                "page": 56,
+                "strategy": "lines",
+                "found": {}
+              },
+              {
+                "page": 57,
+                "strategy": "lines",
+                "found": {
+                  "assets": "188252218704.17"
+                }
+              },
+              {
+                "page": 58,
+                "strategy": "lines",
+                "found": {
+                  "liabilities": "51857424971.48",
+                  "equity": "136394793732.69"
+                }
+              }
+            ],
+            "totals": {
+              "assets": "188252218704.17",
+              "liabilities": "51857424971.48",
+              "equity": "136394793732.69"
+            },
+            "difference": "0.00",
+            "status": "pass"
+          }
+        ]
+      },
+      {
+        "label": "Vanke 2024",
+        "statements": [
+          {
+            "scope": "consolidated",
+            "pages": [
+              151,
+              152
+            ],
+            "pages_detail": [
+              {
+                "page": 151,
+                "strategy": "mixed",
+                "found": {
+                  "assets": "1286259859765.82"
+                }
+              },
+              {
+                "page": 152,
+                "strategy": "mixed",
+                "found": {
+                  "liabilities": "947405197282.08",
+                  "equity": "338854662483.74"
+                }
+              }
+            ],
+            "totals": {
+              "assets": "1286259859765.82",
+              "liabilities": "947405197282.08",
+              "equity": "338854662483.74"
+            },
+            "difference": "0.00",
+            "status": "pass"
+          }
+        ]
+      },
+      {
+        "label": "Gree 2024",
+        "statements": [
+          {
+            "scope": "consolidated",
+            "pages": [
+              111,
+              112
+            ],
+            "pages_detail": [
+              {
+                "page": 111,
+                "strategy": "text",
+                "found": {
+                  "assets": "143228795870.98"
+                }
+              },
+              {
+                "page": 112,
+                "strategy": "text",
+                "found": {
+                  "liabilities": "226518009574.89",
+                  "equity": "141513694947.97"
+                }
+              }
+            ],
+            "totals": {
+              "assets": "143228795870.98",
+              "liabilities": "226518009574.89",
+              "equity": "141513694947.97"
+            },
+            "difference": "-224802908651.88",
+            "status": "fail"
+          }
+        ]
+      }
+    ]
+  },
+  "stability": [
+    {
+      "label": "Moutai 2024 (in-domain)",
+      "ratios": [
+        1.02,
+        1.02,
+        0.96
+      ],
+      "ratio_mean": 1.0,
+      "ratio_min": 0.96,
+      "ratio_max": 1.02
+    },
+    {
+      "label": "Yili 2024",
+      "ratios": [
+        1.0,
+        0.98,
+        1.0
+      ],
+      "ratio_mean": 0.99,
+      "ratio_min": 0.98,
+      "ratio_max": 1.0
+    },
+    {
+      "label": "Wuliangye 2024",
+      "ratios": [
+        0.98,
+        0.98,
+        1.01
+      ],
+      "ratio_mean": 0.99,
+      "ratio_min": 0.98,
+      "ratio_max": 1.01
+    },
+    {
+      "label": "Vanke 2024",
+      "ratios": [
+        6.7,
+        7.05,
+        7.05
+      ],
+      "ratio_mean": 6.93,
+      "ratio_min": 6.7,
+      "ratio_max": 7.05
+    },
+    {
+      "label": "Gree 2024",
+      "ratios": [
+        27.72,
+        28.65,
+        28.39
+      ],
+      "ratio_mean": 28.25,
+      "ratio_min": 27.72,
+      "ratio_max": 28.65
+    }
+  ]
+}
