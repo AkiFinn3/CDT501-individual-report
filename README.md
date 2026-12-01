@@ -97,7 +97,15 @@ captures every amount on Vanke and Gree while doubling every row on all five
 reports.
 
 `run_regression.py` must print `differences: 0` and `verdict: PASS`. That is
-the check that the repair did not damage the group's validated case.
+the check that the repair did not damage the group's validated case. It needs
+only `corpus/moutai_2024_excerpt.pdf`, which is in the repository, so it runs
+in a fresh clone with no download.
+
+If a corpus file is missing, `run_benchmark.py`, `run_boundary_test.py` and
+`run_cost_and_identity.py` exit with status **2** before writing anything, and
+list the missing filenames. `run_benchmark.py` writes its partial run to
+`benchmark_partial.json` rather than overwriting `benchmark.json`, so a
+half-finished run can never be mistaken for the committed result.
 
 ---
 

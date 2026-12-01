@@ -213,6 +213,17 @@ def main(argv=None) -> int:
     ap.add_argument("--out", default="results")
     args = ap.parse_args(argv)
 
+    # Fail before touching any output if the corpus is incomplete: otherwise a
+    # traceback mid-run leaves a half-written result that looks like a real one.
+    needed = [c["file"] for c in CASES]
+    missing = [f for f in needed if not os.path.isfile(os.path.join(args.corpus, f))]
+    if missing:
+        print(f"ERROR: {len(missing)} corpus file(s) missing from {args.corpus}/:")
+        for name in missing:
+            print(f"  - {name}")
+        print("Download them first; see experiment/corpus/README.md.")
+        return 2
+
     os.makedirs(args.out, exist_ok=True)
     out = {"gate": COVERAGE_GATE, "methods": {}}
 

@@ -263,6 +263,23 @@ def main(argv=None) -> int:
         report["reports"].append(entry)
 
     dest = os.path.join(args.out, "benchmark.json")
+
+    missing = [r["label"] for r in report["reports"] if r["missing"]]
+    if missing:
+        # Do not overwrite the committed results with a partial run. A missing
+        # held-out report would silently drop rows from benchmark.json and any
+        # number derived from it. Write the partial run to a separate name and
+        # fail, so a caller cannot mistake it for the real result.
+        partial = os.path.join(args.out, "benchmark_partial.json")
+        with open(partial, "w", encoding="utf-8") as fh:
+            json.dump(report, fh, ensure_ascii=False, indent=2)
+        print(f"ERROR: {len(missing)} report(s) missing from {args.corpus}/:")
+        for name in missing:
+            print(f"  - {name}")
+        print("Download them first; see experiment/corpus/README.md.")
+        print(f"Partial output written to {partial}, NOT to {dest}.")
+        return 2
+
     with open(dest, "w", encoding="utf-8") as fh:
         json.dump(report, fh, ensure_ascii=False, indent=2)
 

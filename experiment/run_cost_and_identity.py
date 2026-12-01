@@ -197,6 +197,17 @@ def main(argv=None) -> int:
     ap.add_argument("--repeats", type=int, default=3)
     args = ap.parse_args(argv)
 
+    # Fail before the long timing loop if the corpus is incomplete: otherwise a
+    # traceback minutes in leaves a half-written result that looks real.
+    needed = [c["file"] for c in STATEMENTS]
+    missing = [f for f in needed if not os.path.isfile(os.path.join(args.corpus, f))]
+    if missing:
+        print(f"ERROR: {len(missing)} corpus file(s) missing from {args.corpus}/:")
+        for name in missing:
+            print(f"  - {name}")
+        print("Download them first; see experiment/corpus/README.md.")
+        return 2
+
     os.makedirs(args.out, exist_ok=True)
     cost = {m: time_cases(args.corpus, m, args.repeats)
             for m in ("inherited", "adaptive")}
